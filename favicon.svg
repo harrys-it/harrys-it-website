@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c0e26" />
+      <stop offset="100%" stop-color="#0e0613" />
+    </linearGradient>
+
+    <!-- Accent Gradient for Logo -->
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9c943" />
+      <stop offset="50%" stop-color="#eb8235" />
+      <stop offset="100%" stop-color="#b0334d" />
+    </linearGradient>
+
+    <!-- Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Base Rounded Container -->
+  <rect width="512" height="512" rx="110" fill="url(#bgGlow)" stroke="rgba(247, 235, 208, 0.15)" stroke-width="8" />
+
+  <!-- Inner Ambient Glow Circle -->
+  <circle cx="256" cy="256" r="180" fill="#b0334d" opacity="0.18" filter="url(#glow)" />
+
+  <!-- Code Brackets & H Monogram Icon -->
+  <g filter="url(#glow)">
+    <!-- Left Bracket { -->
+    <path d="M 140 160 C 140 130 160 120 180 120 M 140 160 L 140 220 C 140 240 120 256 100 256 C 120 256 140 272 140 292 L 140 352 M 140 352 C 140 382 160 392 180 392" 
+          fill="none" stroke="url(#accentGradient)" stroke-width="24" stroke-linecap="round" />
+
+    <!-- Right Bracket } -->
+    <path d="M 372 160 C 372 130 352 120 332 120 M 372 160 L 372 220 C 372 240 392 256 412 256 C 392 256 372 272 372 292 L 372 352 M 372 352 C 372 382 352 392 332 392" 
+          fill="none" stroke="url(#accentGradient)" stroke-width="24" stroke-linecap="round" />
+
+    <!-- Center H Monogram Code Symbol -->
+    <!-- Left bar of H -->
+    <line x1="205" y1="170" x2="205" y2="342" stroke="url(#accentGradient)" stroke-width="28" stroke-linecap="round" />
+    <!-- Right bar of H -->
+    <line x1="307" y1="170" x2="307" y2="342" stroke="url(#accentGradient)" stroke-width="28" stroke-linecap="round" />
+    <!-- Crossbar of H -->
+    <line x1="205" y1="256" x2="307" y2="256" stroke="url(#accentGradient)" stroke-width="24" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="sv" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harrys IT — Senior Software Engineer & IT Consultant</title>
+    <meta name="description" content="Harrys IT Aktiebolag - Mångsidig mjukvaruingenjör och IT-konsult specialiserad på Java, Spring, PLC, realtidstelemetri, batteri/BMS-styrning, webb och industriella system.">
+    <meta name="theme-color" content="#120917">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="alternate icon" type="image/x-icon" href="favicon.svg">
+    
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Harrys IT — High-Reliability Software Engineering & IT Consulting">
+    <meta property="og:description" content="Mångsidig IT-konsult med expertis inom realtidstelemetri, industriell PLC-styrning, Java, Spring, batteriövervakning (BMS), WebSockets och databaser.">
+    <meta property="og:url" content="https://harrys-it.com/">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Background Ambient Glows -->
+    <div class="ambient-glow glow-1" aria-hidden="true"></div>
+    <div class="ambient-glow glow-2" aria-hidden="true"></div>
+    <div class="ambient-glow glow-3" aria-hidden="true"></div>
+
+    <!-- Navigation Header -->
+    <header class="site-header" id="header">
+        <div class="container nav-container">
+            <a href="#hero" class="brand-logo" aria-label="Harrys IT Hem">
+                <span class="logo-icon">&lt;/&gt;</span>
+                <span class="logo-text">Harrys<span class="logo-accent">IT</span></span>
+            </a>
+
+            <nav class="main-nav" id="mainNav" aria-label="Huvudmeny">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">Om mig</a></li>
+                    <li><a href="#services" class="nav-link">Tjänster</a></li>
+                    <li><a href="#stack" class="nav-link">Teknikstack</a></li>
+                    <li><a href="#strengths" class="nav-link">Arbetssätt</a></li>
+                    <li><a href="#contact" class="nav-link btn-nav-cta">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Öppna meny" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span>Tillgänglig för konsultuppdrag & systemutveckling</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Högpresterande mjukvaruteknik & <span class="gradient-text">IT-konsulting</span>
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Brobyggare mellan industriell hårdvarustyrning, realtidstelemetri och skalförstärkta molnlösningar. Dokumenterad framgång i både små och storskaliga projekt inom mjukvaru- och systemutveckling.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">
+                            <span>Kontakta mig</span>
+                            <svg class="btn-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                        <a href="#services" class="btn btn-secondary">
+                            <span>Utforska kompetenser</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Indicators / Highlights -->
+                    <div class="hero-trust-bar">
+                        <div class="trust-item">
+                            <span class="trust-title">Mjukvaruingenjör</span>
+                            <span class="trust-desc">Systemarkitektur & Utveckling</span>
+                        </div>
+                        <div class="trust-divider"></div>
+                        <div class="trust-item">
+                            <span class="trust-title">Låg- & Högnivå</span>
+                            <span class="trust-desc">Java, Spring, Telemetri, PLC</span>
+                        </div>
+                        <div class="trust-divider"></div>
+                        <div class="trust-item">
+                            <span class="trust-title">Resiliens</span>
+                            <span class="trust-desc">Höga krav & korta deadlines</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="glass-card code-preview-card">
+                        <div class="card-header-bar">
+                            <div class="dots">
+                                <span class="dot dot-red"></span>
+                                <span class="dot dot-yellow"></span>
+                                <span class="dot dot-green"></span>
+                            </div>
+                            <span class="card-title-text">EngineerProfile.java</span>
+                        </div>
+                        <div class="code-body">
+                            <pre><code><span class="code-keyword">public class</span> <span class="code-class">EngineerProfile</span> {
+    <span class="code-keyword">private final</span> String role = <span class="code-string">"Senior Software Engineer"</span>;
+    <span class="code-keyword">private final</span> String[] coreSkills = {
+        <span class="code-string">"Java / Spring / Microservices"</span>,
+        <span class="code-string">"Real-Time Telemetry (WebSockets)"</span>,
+        <span class="code-string">"PLC & Battery Management Systems"</span>,
+        <span class="code-string">"TypeScript / Angular / Kiosk UI"</span>
+    };
+
+    <span class="code-keyword">public</span> EngineerCapabilities <span class="code-method">getCapabilities</span>() {
+        <span class="code-keyword">return new</span> EngineerCapabilities()
+            .setMeticulous(<span class="code-keyword">true</span>)
+            .setFastWorking(<span class="code-keyword">true</span>)
+            .setStressResilience(<span class="code-keyword">true</span>)
+            .setConfidentialityCompliant(<span class="code-keyword">true</span>);
+    }
+}</code></pre>
+                        </div>
+                        <div class="card-footer-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Om mig</span>
+                    <h2 class="section-title">Erfarenhet, noggrannhet & flexibilitet</h2>
+                    <p class="section-lead">
+                        En mångsidig mjukvaruingenjör som levererar kvalitetssäkrad kod i komplexa miljöer.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="glass-card about-card-main">
+                        <div class="icon-box">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                        </div>
+                        <h3>Professionell. Noggrann. Snabbarbetad.</h3>
+                        <p>
+                            Med mångårig erfarenhet som mjukvaruingenjör har jag en solid teoretisk och praktisk grund inom mjukvaruteknik och systemarkitektur. Min yrkeserfarenhet sträcker sig från industriell PLC-styrning och realtidstelemetri nära hårdvaran till storskaliga distribuerade backend-system, proxy-servrar och moderna pekskärmsgränssnitt.
+                        </p>
+                        <p>
+                            Jag är van att arbeta under hög stress med strikta deadlines och att hantera konfidentiell information med högsta integritet. Utmärkt på att arbeta direkt med kunden och arbetsgivaren för att bryta ner komplexa problem och abstrakta beslut till färdiga, robusta system.
+                        </p>
+                    </div>
+
+                    <div class="about-highlights-grid">
+                        <div class="glass-card highlight-card">
+                            <div class="highlight-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                            </div>
+                            <h4>Direkt Problemlösning</h4>
+                            <p>Tät dialog med uppdragsgivaren för att snabbt transformera behov till fungerande arkitektur.</p>
+                        </div>
+
+                        <div class="glass-card highlight-card">
+                            <div class="highlight-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                            </div>
+                            <h4>Konfidentialitet & Säkerhet</h4>
+                            <p>Beprövad vana av att hantera känsliga affärssystem och skyddsvärda kodbaser.</p>
+                        </div>
+
+                        <div class="glass-card highlight-card">
+                            <div class="highlight-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            </div>
+                            <h4>Leverans under Stress</h4>
+                            <p>Förmåga att behålla struktur och hög kodkvalitet även vid korta tidsramar.</p>
+                        </div>
+
+                        <div class="glass-card highlight-card">
+                            <div class="highlight-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                            </div>
+                            <h4>Bred Spännvidd</h4>
+                            <p>Kombinerar djup kunskap i Java/Spring med realtidstelemetri, PLC och moderna webbramverk.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services & Expertise Section -->
+        <section class="section services-section" id="services">
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-tag">Tjänster & Expertis</span>
+                    <h2 class="section-title">Kompetensområden</h2>
+                    <p class="section-lead">Skräddarsydda mjukvarulösningar för avancerade tekniska utmaningar.</p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="glass-card service-card">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                        </div>
+                        <h3>Backend & Enterprise System</h3>
+                        <p>
+                            Byggande av robusta, skalförstärkta mikrotjänster och backend-applikationer. Erfarenhet av Java-ekosystemet, Spring Boot, databasmodellering och REST/WebSocket API-design.
+                        </p>
+                        <ul class="service-list">
+                            <li>Java & Spring Framework / Spring Boot</li>
+                            <li>Relationsdatabaser (PostgreSQL, MySQL) & ORM</li>
+                            <li>API-arkitektur (REST, OpenAPI v3, WebSockets)</li>
+                            <li>Hög tillgänglighet & säkerhet</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 2 (Highlight) -->
+                    <div class="glass-card service-card highlight-border">
+                        <div class="service-badge">Realtid & Energi</div>
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                        </div>
+                        <h3>Realtidstelemetri & Batteriövervakning (BMS)</h3>
+                        <p>
+                            Sub-sekunds synkronisering av telemetriströmmar via WebSockets, batteriövervakning (SOH - State of Health, RSOC, laddningskurvor och cykeldata) samt aggregerad flottstyrning.
+                        </p>
+                        <ul class="service-list">
+                            <li>Realtidstelemetri med WebSockets & RxJS</li>
+                            <li>Batterihälsa (SOH) & laddningslogik</li>
+                            <li>Flottstyring & mikrotjänst-proxys</li>
+                            <li>Kontraktsdrivna API:er (OpenAPI generation)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="glass-card service-card">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>
+                        </div>
+                        <h3>Industriell Styrning & Säkerhet</h3>
+                        <p>
+                            Integrerad miljö- och säkerhetsövervakning nära hårdvaran, PLC-styrning, RS485-seriell kommunikation samt orkestrering av prioriterade larmer (Kategori A/B/C) och audit-loggning.
+                        </p>
+                        <ul class="service-list">
+                            <li>PLC-styrning & hårdvaruövervakning</li>
+                            <li>RS485, Modbus & seriell protokollhantering</li>
+                            <li>Miljö- och brandskyddslarm (Kategori A/B/C)</li>
+                            <li>Embedded Linux & systemdrivrutiner</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="glass-card service-card">
+                        <div class="service-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                        </div>
+                        <h3>Webbdesign, Kiosk UI & Systemintegration</h3>
+                        <p>
+                            Modern frontend-utveckling och operativportaler för industrimiljöer och pekskärmar. Sömlös integration mellan webbgränssnitt, virtuella tangentbord och bakomliggande proxies.
+                        </p>
+                        <ul class="service-list">
+                            <li>TypeScript, Angular & Modern JavaScript</li>
+                            <li>Industriella pekskärms- & Kioskgränssnitt</li>
+                            <li>Flerspråkig i18n & dynamiska tangentbord</li>
+                            <li>Docker-paketering, CI/CD & Linux-administration</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tech Stack Section -->
+        <section class="section stack-section" id="stack">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Verktyg & Tekniker</span>
+                    <h2 class="section-title">Teknikstack & Verktyg</h2>
+                    <p class="section-lead">Beprövade teknologier för pålitlig mjukvaruutveckling.</p>
+                </div>
+
+                <div class="tech-grid">
+                    <div class="glass-card tech-card">
+                        <div class="tech-category-title">Programmeringsspråk & Scripting</div>
+                        <div class="tech-chips">
+                            <span class="tech-chip"><span class="chip-icon">☕</span> Java</span>
+                            <span class="tech-chip"><span class="chip-icon">🔷</span> TypeScript</span>
+                            <span class="tech-chip"><span class="chip-icon">🟨</span> JavaScript (ES6+)</span>
+                            <span class="tech-chip"><span class="chip-icon">🐍</span> Python</span>
+                            <span class="tech-chip"><span class="chip-icon">🗄️</span> SQL</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-card tech-card">
+                        <div class="tech-category-title">Ramverk & Bibliotek</div>
+                        <div class="tech-chips">
+                            <span class="tech-chip"><span class="chip-icon">🌱</span> Spring Boot / Framework</span>
+                            <span class="tech-chip"><span class="chip-icon">🅰️</span> Angular</span>
+                            <span class="tech-chip"><span class="chip-icon">📄</span> OpenAPI / Swagger</span>
+                            <span class="tech-chip"><span class="chip-icon">🚀</span> Express / Node.js</span>
+                            <span class="tech-chip"><span class="chip-icon">🎨</span> HTML5 & CSS3 / Sass</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-card tech-card">
+                        <div class="tech-category-title">Protokoll, Telemetri & Styrning</div>
+                        <div class="tech-chips">
+                            <span class="tech-chip"><span class="chip-icon">⚡</span> WebSockets (Realtid)</span>
+                            <span class="tech-chip"><span class="chip-icon">🔋</span> BMS / Batteriövervakning</span>
+                            <span class="tech-chip"><span class="chip-icon">📟</span> PLC-styrning</span>
+                            <span class="tech-chip"><span class="chip-icon">🔌</span> RS485 / Seriell</span>
+                            <span class="tech-chip"><span class="chip-icon">🌐</span> REST & OpenAPI v3</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-card tech-card">
+                        <div class="tech-category-title">Plattformar & Industriella Verktyg</div>
+                        <div class="tech-chips">
+                            <span class="tech-chip"><span class="chip-icon">🖥️</span> Kiosk / Touchscreen UI</span>
+                            <span class="tech-chip"><span class="chip-icon">🐧</span> Linux Administration</span>
+                            <span class="tech-chip"><span class="chip-icon">🐳</span> Docker</span>
+                            <span class="tech-chip"><span class="chip-icon">🐘</span> PostgreSQL / MySQL</span>
+                            <span class="tech-chip"><span class="chip-icon">📦</span> Git & Gradle / Maven</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Strengths / Working Approach Section -->
+        <section class="section strengths-section" id="strengths">
+            <div class="container">
+                <div class="glass-card banner-card">
+                    <div class="banner-content">
+                        <span class="section-tag">Varför välja Harrys IT</span>
+                        <h2>Fokus på värdeskapande & teknisk excellens</h2>
+                        <div class="banner-pillars">
+                            <div class="pillar-item">
+                                <div class="pillar-number">01</div>
+                                <h4>Mätbar Kvalitet</h4>
+                                <p>Genomtänkt arkitektur som är lätt att underhålla och vidareutveckla.</p>
+                            </div>
+                            <div class="pillar-item">
+                                <div class="pillar-number">02</div>
+                                <h4>Snabb Anpassning</h4>
+                                <p>Sätter sig snabbt in i befintliga kodbaser och domänspecifik logik.</p>
+                            </div>
+                            <div class="pillar-item">
+                                <div class="pillar-number">03</div>
+                                <h4>Leveransprecision</h4>
+                                <p>Levererar enligt överenskomna deadlines även under hög belastning.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+                <div class="glass-card contact-card">
+                    <div class="contact-grid">
+                        <div class="contact-info">
+                            <span class="section-tag">Kontakt</span>
+                            <h2>Ta kontakt för uppdrag eller rådgivning</h2>
+                            <p>
+                                Söker du en erfaren och mångsidig mjukvaruingenjör för ditt projekt? Hör av dig via e-post så återkommer jag inom kort.
+                            </p>
+                            
+                            <div class="contact-status">
+                                <span class="status-indicator"></span>
+                                <span>Öppen för nya konsultuppdrag & samarbeten</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-action-box">
+                            <div class="email-display-card">
+                                <span class="email-label">E-postadress</span>
+                                <a href="mailto:magnus@harrys-it.com" class="email-value" id="emailLink">
+                                    magnus@harrys-it.com
+                                </a>
+                                
+                                <div class="contact-buttons">
+                                    <a href="mailto:magnus@harrys-it.com" class="btn btn-primary btn-full">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                        <span>Skicka e-post</span>
+                                    </a>
+                                    <button type="button" class="btn btn-secondary btn-full" id="copyEmailBtn">
+                                        <svg class="copy-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                                        <span id="copyBtnText">Kopiera e-post</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <a href="#hero" class="brand-logo footer-logo">
+                    <span class="logo-icon">&lt;/&gt;</span>
+                    <span class="logo-text">Harrys<span class="logo-accent">IT</span></span>
+                </a>
+                <p class="footer-copyright">
+                    © 2026 Harrys IT Aktiebolag. Alla rättigheter förbehållna.
+                </p>
+            </div>
+            
+            <div class="footer-right">
+                <a href="#about" class="footer-link">Om mig</a>
+                <a href="#services" class="footer-link">Tjänster</a>
+                <a href="#stack" class="footer-link">Teknikstack</a>
+                <a href="#contact" class="footer-link">Kontakt</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
